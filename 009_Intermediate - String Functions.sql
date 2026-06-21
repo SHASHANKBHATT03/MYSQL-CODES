@@ -1,9 +1,5 @@
 #Now let's look at string functions. These help us change and look at strings differently.
 
-SELECT * 
-FROM bakery.customers;
-
-
 #Length will give us the length of each value
 SELECT LENGTH('sky');
 
