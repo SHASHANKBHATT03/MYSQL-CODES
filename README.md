@@ -32,7 +32,13 @@ This repository serves as a step-by-step guide and personal code portfolio for M
 *   **017_Portfolio Project - Data Cleaning.sql:** End-to-end cleaning workflow on the raw global layoffs dataset. Includes removing duplicates, standardizing text, handling null values, and dropping irrelevant columns.
 *   **018_Portfolio Project - EDA.sql:** In-depth Exploratory Data Analysis (EDA) to uncover trends, company layoffs patterns, and timelines from the cleaned dataset.
 
-## 🛠️ How to Use This Repository
+
+The project made is file 017 and 018 are punlished in this repository 
+
+https://github.com/SHASHANKBHATT03/World_Layoffs_Data_Engineering_and_EDA_using_MYSQL
+
+
+      # 🛠️ How to Use This Repository
 
 1.  **Database Setup:** Run `001_Beginner - Parks_and_Rec_Create_db.sql` first to build your baseline local database.
 2.  **Portfolio Data:** For scripts `017` and `018`, import the provided `layoffs.csv` file into your SQL environment before execution.
